@@ -1,3 +1,5 @@
+[![CI](https://github.com/oentrix/oentrix-website/actions/workflows/ci.yml/badge.svg)](https://github.com/oentrix/oentrix-website/actions/workflows/ci.yml)
+
 # Oentrix
 
 Official website of Oentrix — websites, hosting and AI tools in Bangladesh.
