@@ -13,10 +13,21 @@ Oentrix Limited builds custom websites, NVMe cloud hosting, AI tools and digital
 - Digital growth — campaigns and SEO
 - Security first — hardened setups, safe data handling and regular updates
 - Services shown on the homepage include Oentrix Store, Oentrix Hoster and Oentrix Pay
-- Products shown include PromptLab, Oentrix Tools and Oentrix Intelligence
+- Products shown include PromptLab and Oentrix Intelligence
 
 ## Website
 
 [https://oentrix.com](https://oentrix.com)
+
+## Repository structure
+
+- `README.md` — project overview and links
+- `index.html` — simple landing page for this website
+- `style.css` — landing page styles
+- `script.js` — small landing page interactions
+
+## Contact
+
+Support: [support@oentrix.com](mailto:support@oentrix.com)
 
 Maintained by [Oentrix](https://oentrix.com).
