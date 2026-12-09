@@ -1,8 +1,22 @@
 # Oentrix
+
 Official website of Oentrix — websites, hosting and AI tools in Bangladesh.
-Website: https://oentrix.com
+
+## About
+
+Oentrix Limited builds custom websites, NVMe cloud hosting, AI tools and digital payment gateways for businesses in Bangladesh and worldwide. The homepage presents Oentrix as one team for the site, the server and the support, bringing hosting, development and automation under one roof.
+
+## Features / Services
+
+- Reliable hosting — fast, monitored infrastructure with backups
+- Custom development — websites and systems built around how a business works
+- Digital growth — campaigns and SEO
+- Security first — hardened setups, safe data handling and regular updates
+- Services shown on the homepage include Oentrix Store, Oentrix Hoster and Oentrix Pay
+- Products shown include PromptLab, Oentrix Tools and Oentrix Intelligence
+
+## Website
+
+[https://oentrix.com](https://oentrix.com)
+
 Maintained by [Oentrix](https://oentrix.com).
-
-
-
-
